@@ -1,0 +1,26 @@
+# Data (never committed; GitHub also rejects files over 100 MB)
+data/
+
+# IBM/TabFormer reference clone (third-party code plus its data)
+TabFormer-main/
+
+# MLflow runs and artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Python and Jupyter
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local machine files
+.DS_Store
+.claude/
+
+# Private notes
+CLAUDE.md
+learning-plan.md
+decisions.md
+reading-list.md
